@@ -261,12 +261,13 @@ Do not proceed to Schema Manager until these checks pass.
 
 1. Launch Context Builder from the RadiantOne Main Control Panel.
 2. Open Schema Manager and select the LDAP schemas area.
-3. Start a new LDAP schema extraction using the new/extract schema action.
+3. Start a new LDAP schema extraction using the '+' or the create schema action.
 4. Select `employee_source` as the LDAP data source.
-5. Supply the source base DN if requested by the extraction dialog.
-6. Name the schema `employee_lab` and complete the extraction.
-7. Open the resulting `employee_lab.orx` schema and locate `inetOrgPerson` under Tables.
-8. Expand its Fields and verify `employeeNumber`, `mail`, `cn`, `sn`, `givenName` and `uid` are available.
+5. Supply the source base DN (e.g. `dc=example,dc=test`) if requested by the extraction dialog.
+6. Select `inetOrgPerson` under the Extract LDAP Schema Wizard.
+7. Name the schema `employee_lab` and complete the extraction.
+8. Open the resulting `employee_lab.orx` schema and locate `inetOrgPerson` under Tables.
+9. Expand its Attributes and verify `employeeNumber`, `mail`, `cn`, `sn`, `givenName` and `uid` are available.
 
 If an attribute is missing, verify that it is supported and exposed by the source. Refresh the extraction or use the schema object's Add New Attribute action to define the missing metadata with an appropriate string type. Adding metadata does not populate a source attribute.
 
