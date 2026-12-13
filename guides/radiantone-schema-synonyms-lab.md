@@ -104,7 +104,7 @@ RadiantOne HDAP source
 5. Enter `dc=example,dc=test` as the naming context.
 6. Select **RadiantOne Directory (HDAP) Store** as the backend type (not Virtual Tree or Persistent Cache).
 7. Complete the wizard, save and apply the configuration as required by your release.
-8. Select the new store and verify that it is active. Retain schema checking and verify that the LDAP schema supports `domain`, `organizationalUnit`, `inetOrgPerson`, `employeeNumber` and `mail`. If necessary, consult the directory schema configuration before importing records.
+8. Select the new store and verify that it is active. 
 9. Review indexed attributes. For this small exercise, defaults are sufficient; for larger populations, equality indexes on `employeeNumber` and `mail` are useful.
 10. Open **Directory Browser** and check whether the root entry already exists. A configured naming context and an actual LDAP root entry are distinct concepts. Do not import a duplicate root entry.
 
