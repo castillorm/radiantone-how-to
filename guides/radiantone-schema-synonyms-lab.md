@@ -209,12 +209,12 @@ Context Builder needs an LDAP data source to extract the source schema and retri
 | Setting | Example value |
 |---|---|
 | Data source name | `employee_source` |
+| Type | `VDS` |
 | Host | `localhost` (when connecting to the same RadiantOne instance) |
 | Port | `2389` (verify configured port) |
 | Base DN | `dc=example,dc=test` |
 | Bind DN | Authorized lab read account; lab administrator only if necessary |
 | Password | Enter securely in the configuration UI |
-| TLS | Match the configured listener and trust settings |
 
 5. Test the connection and save the data source.
 6. Verify the bind identity can search the Staff branch and read both key attributes. Schema extraction also requires access to the source schema metadata.
