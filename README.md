@@ -15,7 +15,7 @@ Senior Customer Enablement Consultant – Federal | Radiant Logic
 2. Check the guide's tested version, prerequisites, and environment assumptions.
 3. Follow the steps and complete the validation checks before applying the procedure more broadly.
 
-**3 tutorials currently available.** Additional technical how-to guides will be added as they are published. Planned topics below are placeholders, not links to completed guides.
+**6 tutorials currently available.** Additional technical how-to guides will be added as they are published. Planned topics below are placeholders, not links to completed guides.
 
 ## Guide index
 
@@ -23,9 +23,9 @@ Senior Customer Enablement Consultant – Federal | Radiant Logic
 | --- | --- | --- |
 | Getting started | Lab setup, navigation, and basic configuration | Planned |
 | Active Directory integration | Backend connections, LDAPS, certificate trust, and connectivity | Planned |
-| Identity aggregation and lineage | Source mapping, correlation, account classification, and consumer views | Planned |
+| Identity aggregation and lineage | [One-to-Many LDAP Joins and Multi-Valued Attributes](guides/radiantone-multivalued-join-attributes-lab.md) — configure regular LDAP joins, correlate directory objects, and validate multi-valued results | Published |
 | Context Builder and schema modeling | [Creating and Using Schema Synonyms in Context Builder](guides/radiantone-schema-synonyms-lab.md) — create an HDAP employee directory, configure two logical schema objects with independent primary keys, and publish and validate a virtual view | Published |
-| Virtual views and computed attributes | View configuration, derived attributes, and validation | Planned |
+| Virtual views and computed attributes | [Filtering Virtual Directory Content Using LDAP Filters](guides/radiantone-ldap-content-filtering-lab.md) — apply compound LDAP filters to content nodes and validate independent branch populations.<br>[Constructing Distinguished Names Using Computed Attributes](guides/radiantone-computed-dn-references-lab.md) — generate DN references to published LDAP objects and validate them with base-level searches | Published |
 | Groups and memberships | Nested groups, tokenGroups, and membership troubleshooting | Planned |
 | Monitoring and Splunk | Log collection, dashboard configuration, and health checks | Planned |
 | Persistent cache and replication | [Persistent Cache with HDAP — Hands-On Lab](guides/radiantone-persistent-cache-hdap-lab.md) — build an HDAP source and Raw Layer view, initialize persistent cache, test synchronization, and troubleshoot logs | Published |
@@ -42,11 +42,7 @@ Each guide is a standalone exercise focused on a specific RadiantOne capability.
 | Creating Virtual Views of Active Directory | LDAP data sources, schema extraction, content nodes, and source search boundaries | Planned |
 | Customizing Primary Keys and Relative Distinguished Names | Unique identifiers, RDN configuration, and collision detection | Planned |
 | Creating Multiple Content Branches in a Virtual View | Independent labels, content nodes, and attribute mappings | Planned |
-| Filtering Virtual Directory Content Using LDAP Filters | Selection criteria, compound filters, and incremental validation | Planned |
 | Deriving Attributes Using Computed Expressions | String manipulation, conditional expressions, and missing-value handling | Planned |
-| Constructing Distinguished Names Using Computed Attributes | DN construction, escaping, and reference validation | Planned |
-| Enriching Virtual Objects Using Regular Joins | Join keys, secondary searches, LEFT joins, and one-to-many relationships | Planned |
-| Returning Multi-Valued Attributes from LDAP Joins | Attribute mapping, cardinality, and completeness checks | Planned |
 | Indexing and Refreshing Persistent Caches | Equality indexes, refresh strategies, and change propagation | Planned |
 | Troubleshooting Virtual Views Using Runtime Preview | Source filters, attribute visibility, RDNs, and join diagnostics | Planned |
 
