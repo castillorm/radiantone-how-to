@@ -165,7 +165,7 @@ E999 intentionally has no primary record. Stop if results differ. The matching f
 
 1. Launch **Context Builder > Schema Manager > LDAP Schemas**.
 2. Start a new LDAP schema extraction, choose `equipment_source`, and name the schema `equipment_lookup`.
-3. Select the object classes below if the wizard offers a selection. Complete extraction and save `equipment_lookup.orx`.
+3. Select the object classes below if the wizard offers a selection. Complete extraction and save `equipment_lookup.orx`. (PRO TIP: If you are using Context Builder, sort the list by modified to bring the .orx file that you just created to the top).
 4. Expand each object and its Fields. Verify the listed attributes exist. If missing, check source schema and extraction permissions; do not invent attributes in metadata that the source cannot return.
 5. Right-click each object and select **Edit Primary Key**. Remove the previous key and select the indicated key as the sole primary key. Apply.
 6. Use **Edit RDN** to set the RDN name and identifying value to the indicated key. Save.
@@ -180,10 +180,10 @@ The ORX describes metadata; it does not copy records or calculate attributes. No
 
 1. Open **Context Builder > View Designer** and create a new view definition named `equipment_lookup`.
 2. Select `equipment_lookup.orx` as the LDAP schema and save `equipment_lookup.dvx`.
-3. Select the design-time root (typically `dv=equipment_lookup`). Choose **New Label**, set RDN attribute `ou` and the label value specified below. Use `organizationalUnit` if prompted.
+3. For this exercise create only one branch, `ou=Staff`, using `inetOrgPerson`. Set RDN name and value to `uid`; source base `ou=Personnel,o=equipment_source`; filter `(objectClass=inetOrgPerson)`; expose `uid`, `cn`, `sn`, `employeeNumber`, `objectClass`. Select the design-time root (typically `dv=equipment_lookup`). Choose **New Label**, set RDN attribute `ou` and the label value specified below. Use `organizationalUnit` if prompted.
 4. Select the label and choose **New Content**, then select the indicated schema object. Repeat from the root for each sibling branch.
-5. Select each dynamic content node (not its label). Under **Node Properties > RDN Settings**, verify the RDN name and source value. Under **Attributes**, expose the listed fields. Under **Advanced Settings > Configuration Parameters / Parent DN Settings**, set the source base. Use One Level if configurable. Under **Advanced Settings > LDAP Filter > Assist**, set the indicated filter, preserving any required generated object-class constraint.
-For this exercise create only one branch, `ou=Staff`, using `inetOrgPerson`. Set RDN name and value to `uid`; source base `ou=Personnel,o=equipment_source`; filter `(objectClass=inetOrgPerson)`; expose `uid`, `cn`, `sn`, `employeeNumber`, `objectClass`.
+5. Select each dynamic content node (not its label). Under **Node Properties > RDN Settings**, verify the RDN name and source value. Under **Attributes**, expose the listed fields. Under **Advanced Settings > Configuration Parameters / Parent DN Settings**, set the source base. Use One Level if configurable. Under **Advanced Settings > LDAP Filter > Assist**, set the indicated filter, preserving any required generated object-class constraint. Note that the LDAP Filter is case-sensitive.
+
 
 Save and use Runtime Preview. Expect three entries: e01, e02, e03. Verify their employee numbers E701, E702 and E703 respectively. The inventory is queried directly through the source connection; no secondary virtual branch is necessary.
 
