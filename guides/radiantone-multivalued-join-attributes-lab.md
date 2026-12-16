@@ -192,8 +192,8 @@ Save and use Runtime Preview. Expect three entries: e01, e02, e03. Verify their 
 ### 8.1 Create the profile
 
 1. Select the Staff content node (not the label).
-2. Open **Node Properties > Object > Join Profiles** and click **New**. Choose **Regular Join** and continue.
-3. Choose an LDAP secondary source and select `equipment_source`. If the wizard asks for schema/object, select the device metadata from `equipment_lookup.orx`. Use the LDAP source option rather than a recursive reference to the primary view.
+2. Open **Node Properties > Object > Join Profiles** and click **New**. Choose **Regular Join** and **Next**.
+3. Choose a **Join with External Datasource** and select `equipment_source`. If the wizard asks for schema/object, select the device metadata from `equipment_lookup.orx`. Use the LDAP source option rather than a recursive reference to the primary view.
 4. Set the secondary base DN to `ou=Inventory,o=equipment_source` and scope to One Level.
 5. Configure the LDAP join condition in the filter/condition editor:
 
@@ -321,8 +321,7 @@ Remove the published naming context, then remove the lab DVX and ORX if unused. 
 
 ## References
 
-- [RadiantOne 7.4 Context Builder documentation](https://developer.radiantlogic.com/idm/v7.4/context-builder-guide/)
-- [RadiantOne 7.4 Namespace Configuration Guide](https://developer.radiantlogic.com/idm/v7.4/namespace-configuration-guide/)
+- [RadiantOne 7.4 Context Builder documentation](https://developer.radiantlogic.com/idm/v7.4/context-builder-guide/introduction/)
 - [RFC 4514: LDAP Distinguished Names](https://www.rfc-editor.org/rfc/rfc4514)
 - [RFC 4515: LDAP Search Filters](https://www.rfc-editor.org/rfc/rfc4515)
 
